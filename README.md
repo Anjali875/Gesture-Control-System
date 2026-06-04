@@ -1,4 +1,4 @@
-# Gesture Control Presenter 🎮🖐️
+# Gesture Control Presenter 🖐️
 
 Control your Google Slides presentations using hand gestures through your laptop camera using Computer Vision and AI.
 
@@ -15,9 +15,8 @@ to detect hand gestures and convert them into presentation controls like:
 * Start Presentation
 * Exit Presentation
 
----
 
-# 🚀 Features
+# Features
 
 ✅ Control Google Slides using gestures
 ✅ Real-time hand tracking using AI
@@ -25,9 +24,8 @@ to detect hand gestures and convert them into presentation controls like:
 ✅ No additional hardware required
 ✅ Beginner-friendly AI + Computer Vision project
 
----
 
-# 🧠 Gesture Controls
+#  Gesture Controls
 
 | Gesture          | Action          |
 | ---------------- | --------------- |
@@ -36,9 +34,8 @@ to detect hand gestures and convert them into presentation controls like:
 | ✌️ Two Fingers   | Start Slideshow |
 | ✊ Fist           | Exit Slideshow  |
 
----
 
-# 🛠️ Technologies Used
+#  Techstack Used
 
 * Python
 * OpenCV
@@ -47,7 +44,7 @@ to detect hand gestures and convert them into presentation controls like:
 
 ---
 
-# 📦 Installation
+# Installation
 
 ## Step 1 — Clone Project
 
@@ -72,7 +69,7 @@ python3 setup_models.py
 
 ---
 
-# ▶️ Run the App
+#  Run the App
 
 ```bash
 python3 main.py
@@ -80,7 +77,7 @@ python3 main.py
 
 ---
 
-# 💻 macOS Permission Setup
+#  macOS Permission Setup
 
 For keyboard control to work on macOS:
 
@@ -105,7 +102,7 @@ Without these permissions, the app cannot control Google Slides.
 
 ---
 
-# 🎯 How to Use
+#  How to Use
 
 1. Open Google Slides in Chrome
 2. Start slideshow mode
@@ -113,9 +110,8 @@ Without these permissions, the app cannot control Google Slides.
 4. Show gestures in front of webcam
 5. Control slides hands-free
 
----
 
-# 📂 Project Structure
+# Project Structure
 
 ```bash
 gesture-control/
@@ -129,9 +125,8 @@ gesture-control/
     └── hand_landmarker.task
 ```
 
----
 
-# 📜 requirements.txt
+# requirements.txt
 
 ```txt
 mediapipe==0.10.35
@@ -141,7 +136,7 @@ pyautogui>=0.9.54
 
 ---
 
-# 🧩 How It Works
+# How It Works
 
 The application:
 
@@ -153,7 +148,7 @@ The application:
 
 ---
 
-# 🔮 Future Improvements
+# Future Improvements
 
 * Swipe gesture recognition
 * Gesture-based laser pointer
@@ -162,9 +157,7 @@ The application:
 * AI-powered custom gesture training
 * Multi-hand support
 
----
-
-# 🎓 Learning Outcomes
+# Learning Outcomes
 
 This project helps students understand:
 
@@ -174,21 +167,7 @@ This project helps students understand:
 * Real-time webcam processing
 * Automation using Python
 
----
-
-# 📸 Demo Idea
-
-Use this project during:
-
-* AI Workshops
-* Hackathons
-* College Tech Fests
-* Computer Vision Sessions
-* Smart Classroom Demonstrations
-
----
-
-# ⚠️ Notes
+# Notes
 
 * Ensure good lighting conditions
 * Keep hand visible to webcam
@@ -201,8 +180,5 @@ Use this project during:
 ![MediaPipe Hand Tracking Demo](https://google-ai-edge.github.io/mediapipe-samples-web/#/vision/hand_landmarker)
 ![Google AI Media Pipe] (https://ai.google.dev/edge/mediapipe/solutions/guide)
 
----
 
-# 👨‍💻 Built With AI + Computer Vision
-
-A futuristic interaction system powered by hand tracking and real-time gesture recognition.
+# Built With AI + Computer Vision
